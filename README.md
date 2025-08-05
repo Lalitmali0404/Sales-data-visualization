@@ -1,7 +1,7 @@
 
-# 📊 Task 2: Sales Data Visualization & Storytelling
+# Sales Data Visualization & Storytelling
 
-This repository contains the dataset and project brief for **Task 2** of a 45-day internship focused on data visualization and storytelling using **Tableau or Power BI**.
+This repository contains the dataset and project brief focused on data visualization and storytelling using **Tableau or Power BI**.
 
 ---
 
@@ -82,4 +82,3 @@ The dataset contains fictional sales data with the following fields:
 
 ---
 
-✅ Internship Task 2 Complete!
